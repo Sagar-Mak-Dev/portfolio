@@ -50,9 +50,9 @@ I'm a detail-oriented **video editor from Ahmedabad** with a background in compu
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-Setup and editing notes are in [SETUP.md](SETUP.md).
 
----
+
+
 
 <div align="center">
 
