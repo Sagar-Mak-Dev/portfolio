@@ -6,7 +6,6 @@
 
 [![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-3d7bff?style=for-the-badge)](https://sagar-mak-dev.github.io/portfolio/)
 [![Email](https://img.shields.io/badge/Email-Me-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sagarmakwana0031@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917016005993)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sagar-makwana-31676a370)
 
 </div>
